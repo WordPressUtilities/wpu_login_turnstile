@@ -1,2 +1,3 @@
-# wpu_login_turnstile
+# WPU Login Turnstile
+
 Add Cloudflare Turnstile on WP Login
